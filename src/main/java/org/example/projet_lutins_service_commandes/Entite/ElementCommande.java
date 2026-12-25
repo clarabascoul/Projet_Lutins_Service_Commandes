@@ -1,8 +1,10 @@
 package org.example.projet_lutins_service_commandes.Entite;
 
+import jakarta.persistence.Embeddable;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 
+@Embeddable
 public class ElementCommande {
     @Enumerated(EnumType.STRING)
     private Catalogue cadeau;
@@ -11,8 +13,8 @@ public class ElementCommande {
     private int quantiteDemandee;
     private int quantiteReservee;
 
+    //JPA
     protected ElementCommande() {
-        // requis par JPA
     }
 
 
